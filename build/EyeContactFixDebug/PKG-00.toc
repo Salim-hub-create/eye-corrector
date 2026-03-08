@@ -1,0 +1,75 @@
+('C:\\Users\\basma\\Downloads\\eye '
+ 'corrector\\build\\EyeContactFixDebug\\EyeContactFixDebug.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\build\\EyeContactFixDebug\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_setuptools',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_setuptools.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('pyi_rth_mplconfig',
+   'C:\\Users\\basma\\Downloads\\eye '
+   'corrector\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_mplconfig.py',
+   'PYSOURCE'),
+  ('gaze_correction',
+   'C:\\Users\\basma\\Downloads\\eye corrector\\gaze_correction.py',
+   'PYSOURCE')],
+ 'python313.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
